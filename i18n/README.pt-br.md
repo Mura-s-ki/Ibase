@@ -60,7 +60,7 @@ pnpm dev:studio   # Studio em http://localhost:8082
 pnpm dev:docs     # site de documentação
 ```
 
-Para rodar a plataforma completa por conta própria, veja [`docker/README.md`](../docker/README.md). Para mais comandos de desenvolvimento, veja o [DEVELOPERS.md](../DEVELOPERS.md).
+Para rodar a plataforma completa por conta própria, veja [`docker/README.md`](../docker/README.md). No Windows, os atalhos em [`docker/windows`](../docker/windows/LEIA-ME.md) ligam e desligam tudo com dois cliques. Para mais comandos de desenvolvimento, veja o [DEVELOPERS.md](../DEVELOPERS.md).
 
 ## Licença
 

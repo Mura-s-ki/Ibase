@@ -1,0 +1,8 @@
+# Files mounted into Linux containers break with CRLF line endings, which Git
+# produces by default on Windows checkouts.
+docker/** text=auto eol=lf
+*.sh text eol=lf
+
+# Windows launchers need CRLF for cmd.exe to parse them reliably.
+docker/windows/*.bat text eol=crlf
+docker/windows/*.ps1 text eol=crlf

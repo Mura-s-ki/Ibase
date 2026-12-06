@@ -17,7 +17,7 @@ O Docker resolve isso. Ele roda cada programa dentro de um **contêiner**, uma c
 
 ## Instalação (só uma vez)
 
-1. **Ative o WSL:** abra o PowerShell como administrador (menu Iniciar, digite PowerShell, botão direito, **Executar como administrador**), rode `wsl --install` e reinicie o computador. Sem isso, o instalador do Docker falha com a mensagem "Virtual Machine Platform".
+1. **Ative o WSL:** abra o PowerShell como administrador (menu Iniciar, digite PowerShell, botão direito, **Executar como administrador**), rode `wsl --install --no-distribution` e reinicie o computador. Isso liga só a base de que o Docker precisa, sem instalar o Ubuntu nem mexer no Windows. Sem isso, o instalador do Docker falha com a mensagem "Virtual Machine Platform".
 2. **Instale o Docker Desktop:** https://www.docker.com/products/docker-desktop/
    - Na tela de configuração, deixe a opção recomendada: **Per-user installation**, com **WSL 2** e o atalho na área de trabalho marcados.
    - Reinicie o computador quando ele pedir.

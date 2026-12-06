@@ -61,7 +61,7 @@
     "@react-pdf/renderer": "^4.9.0",
     "@sentry/react": "^10.75.2",
     "@sentry/tanstackstart-react": "catalog:",
-    "@smithy/property-provider": "^4.0.4",
+    "@smithy/property-provider": "^4.5.2",
     "@stripe/react-stripe-js": "7.1.0",
     "@stripe/stripe-js": "10.3.0",
     "@stripe/sync-engine": "1.0.32",

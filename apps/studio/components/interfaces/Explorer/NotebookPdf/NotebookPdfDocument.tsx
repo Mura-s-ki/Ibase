@@ -20,11 +20,11 @@ function SupabaseLogoMark() {
     <Svg viewBox="0 0 109 113" style={pdfStyles.headerLogoMark}>
       <Path
         d="M12 86h85a6 6 0 0 1 6 6v10a6 6 0 0 1 -6 6h-85a6 6 0 0 1 -6 -6v-10a6 6 0 0 1 6 -6Z"
-        fill="#3ECF8E"
+        fill="#B77FF2"
       />
       <Path
         d="M41.5 15a13 13 0 1 0 26 0a13 13 0 1 0 -26 0ZM45.5 35h18a4 4 0 0 1 4 4v41h-26v-41a4 4 0 0 1 4 -4Z"
-        fill="#3ECF8E"
+        fill="#B77FF2"
       />
     </Svg>
   )

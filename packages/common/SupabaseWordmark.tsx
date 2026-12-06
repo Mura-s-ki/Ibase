@@ -46,7 +46,7 @@ export const SupabaseWordmark = ({ className }: { className?: string }) => {
       />
       <path
         d="M41.5 15a13 13 0 1 0 26 0a13 13 0 1 0 -26 0ZM45.5 35h18a4 4 0 0 1 4 4v41h-26v-41a4 4 0 0 1 4 -4Z"
-        fill="#3ECF8E"
+        fill="#B77FF2"
       />
       <defs>
         <linearGradient
@@ -57,8 +57,8 @@ export const SupabaseWordmark = ({ className }: { className?: string }) => {
           y2="71.8295"
           gradientUnits="userSpaceOnUse"
         >
-          <stop stopColor="#249361" />
-          <stop offset="1" stopColor="#3ECF8E" />
+          <stop stopColor="#7A41AF" />
+          <stop offset="1" stopColor="#B77FF2" />
         </linearGradient>
         <linearGradient
           id={grad1}

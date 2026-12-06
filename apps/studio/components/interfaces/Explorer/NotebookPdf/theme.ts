@@ -12,7 +12,7 @@ export const pdfColors = {
   textMuted: '#464646',
   textTertiary: '#696969',
   border: '#e9e9e9',
-  brand: '#24b47e',
+  brand: '#7A41AF',
   grayHeader: '#f0f0f0',
   graySqlBox: '#f8f8f8',
   sqlTextColor: '#444444',

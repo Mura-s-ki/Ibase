@@ -36,8 +36,18 @@ if (-not (Get-Command docker -ErrorAction SilentlyContinue)) {
 
 # 2. Docker ligado? Se não, abre o Docker Desktop e espera até 3 minutos.
 if (-not (DockerPronto)) {
-    $exe = Join-Path $env:ProgramFiles 'Docker\Docker\Docker Desktop.exe'
-    if (Test-Path $exe) { Start-Process $exe }
+    # Instalação para todos os usuários fica em Arquivos de Programas; a
+    # instalação por usuário (a recomendada pelo instalador) fica no AppData.
+    $exe = @(
+        (Join-Path $env:ProgramFiles 'Docker\Docker\Docker Desktop.exe'),
+        (Join-Path $env:LOCALAPPDATA 'Programs\DockerDesktop\Docker Desktop.exe'),
+        (Join-Path $env:LOCALAPPDATA 'Docker\Docker Desktop.exe')
+    ) | Where-Object { Test-Path $_ } | Select-Object -First 1
+    if (-not $exe) {
+        $exe = Get-ChildItem -Path (Join-Path $env:LOCALAPPDATA 'Programs') -Filter 'Docker Desktop.exe' -Recurse -Depth 3 -ErrorAction SilentlyContinue |
+            Select-Object -First 1 -ExpandProperty FullName
+    }
+    if ($exe) { Start-Process $exe }
     Write-Host 'Abrindo o Docker Desktop. Aguarde...'
     $pronto = $false
     for ($i = 0; $i -lt 90; $i++) {

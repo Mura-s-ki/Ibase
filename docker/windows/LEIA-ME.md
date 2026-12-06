@@ -18,7 +18,7 @@ O Docker resolve isso. Ele roda cada programa dentro de um **contêiner**, uma c
 ## Instalação (só uma vez)
 
 1. **Instale o Docker Desktop:** https://www.docker.com/products/docker-desktop/
-   - Durante a instalação, deixe marcada a opção de usar o **WSL 2**.
+   - Na tela de configuração, deixe a opção recomendada: **Per-user installation**, com **WSL 2** e o atalho na área de trabalho marcados.
    - Reinicie o computador quando ele pedir.
    - Abra o Docker Desktop uma vez e aceite os termos. Não precisa criar conta: dá para pular o login.
 2. **Baixe o seu repositório:** instale o GitHub Desktop (https://desktop.github.com/), entre com a sua conta e clone o `Mura-s-ki/Ibase`.

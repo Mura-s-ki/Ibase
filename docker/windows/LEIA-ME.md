@@ -17,12 +17,13 @@ O Docker resolve isso. Ele roda cada programa dentro de um **contêiner**, uma c
 
 ## Instalação (só uma vez)
 
-1. **Instale o Docker Desktop:** https://www.docker.com/products/docker-desktop/
+1. **Ative o WSL:** abra o PowerShell como administrador (menu Iniciar, digite PowerShell, botão direito, **Executar como administrador**), rode `wsl --install` e reinicie o computador. Sem isso, o instalador do Docker falha com a mensagem "Virtual Machine Platform".
+2. **Instale o Docker Desktop:** https://www.docker.com/products/docker-desktop/
    - Na tela de configuração, deixe a opção recomendada: **Per-user installation**, com **WSL 2** e o atalho na área de trabalho marcados.
    - Reinicie o computador quando ele pedir.
    - Abra o Docker Desktop uma vez e aceite os termos. Não precisa criar conta: dá para pular o login.
-2. **Baixe o seu repositório:** instale o GitHub Desktop (https://desktop.github.com/), entre com a sua conta e clone o `Mura-s-ki/Ibase`.
-3. Abra a pasta do repositório, entre em `docker\windows` e dê dois cliques em **Iniciar Ibase.bat**.
+3. **Baixe o seu repositório:** instale o GitHub Desktop (https://desktop.github.com/), entre com a sua conta e clone o `Mura-s-ki/Ibase`.
+4. Abra a pasta do repositório, entre em `docker\windows` e dê dois cliques em **Iniciar Ibase.bat**.
 
 Na primeira vez ele:
 

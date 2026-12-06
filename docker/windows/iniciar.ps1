@@ -85,14 +85,30 @@ foreach ($nome in @('Iniciar Ibase', 'Parar Ibase')) {
     }
 }
 
-# 5. Liga os serviços.
+# 5. Painel do Ibase: baixa a versão mais nova. Sem internet, usa a que já está
+#    no computador. Se ainda não existir, usa o painel oficial por enquanto.
+$painel = 'ghcr.io/mura-s-ki/ibase-studio:latest'
+Write-Host 'Procurando atualização do painel do Ibase...'
+docker pull -q $painel *> $null
+if ($LASTEXITCODE -ne 0) {
+    docker image inspect $painel *> $null
+    if ($LASTEXITCODE -ne 0) {
+        $linha = Select-String -Path 'docker-compose.yml' -Pattern '^\s*image:\s*(supabase/studio:\S+)' | Select-Object -First 1
+        if ($linha) {
+            $env:IBASE_STUDIO_IMAGE = $linha.Matches[0].Groups[1].Value
+            Write-Host 'O painel do Ibase ainda não está disponível. Usando o painel oficial por enquanto.' -ForegroundColor Yellow
+        }
+    }
+}
+
+# 6. Liga os serviços.
 Write-Host 'Ligando os serviços. Na primeira vez ele baixa alguns GB, pode demorar bastante.'
 docker @composeArgs up -d
 if ($LASTEXITCODE -ne 0) {
     Erro 'Algum serviço não subiu. Veja a mensagem acima, ou rode "Parar Ibase" e tente de novo.'
 }
 
-# 6. Espera o painel responder (até 4 minutos).
+# 7. Espera o painel responder (até 4 minutos).
 Write-Host 'Esperando o painel ficar pronto...'
 $no_ar = $false
 for ($i = 0; $i -lt 120; $i++) {
@@ -110,7 +126,7 @@ if (-not $no_ar) {
     Erro 'O painel não respondeu a tempo. Espere mais um minuto e abra http://localhost:8000 no navegador.'
 }
 
-# 7. Mostra os dados de acesso e abre o painel.
+# 8. Mostra os dados de acesso e abre o painel.
 $config = @{}
 Get-Content '.env' | ForEach-Object {
     if ($_ -match '^\s*([A-Z0-9_]+)=(.*)$') { $config[$Matches[1]] = $Matches[2] }

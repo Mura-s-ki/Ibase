@@ -36,19 +36,19 @@ These services and the client libraries (`@supabase/supabase-js` and the SDKs fo
 
 ## Repository structure
 
-| Directory            | Contents                                                   |
-| -------------------- | ---------------------------------------------------------- |
-| `apps/studio`        | Studio, the dashboard                                      |
-| `apps/docs`          | Documentation site                                         |
-| `apps/design-system` | Component demos for Studio UI patterns                     |
-| `apps/ui-library`    | Registry of reusable UI blocks                             |
-| `apps/lite-studio`   | Lightweight Studio                                         |
-| `apps/kb`            | Knowledge base                                             |
-| `apps/learn`         | Courses                                                    |
-| `packages/*`         | Shared UI components, utilities, and data                  |
-| `docker`             | Self-hosting with Docker Compose                           |
-| `examples`           | Example apps                                               |
-| `e2e`                | End-to-end tests (Playwright)                              |
+| Directory            | Contents                                  |
+| -------------------- | ----------------------------------------- |
+| `apps/studio`        | Studio, the dashboard                     |
+| `apps/docs`          | Documentation site                        |
+| `apps/design-system` | Component demos for Studio UI patterns    |
+| `apps/ui-library`    | Registry of reusable UI blocks            |
+| `apps/lite-studio`   | Lightweight Studio                        |
+| `apps/kb`            | Knowledge base                            |
+| `apps/learn`         | Courses                                   |
+| `packages/*`         | Shared UI components, utilities, and data |
+| `docker`             | Self-hosting with Docker Compose          |
+| `examples`           | Example apps                              |
+| `e2e`                | End-to-end tests (Playwright)             |
 
 ## Getting started
 
@@ -60,7 +60,7 @@ pnpm dev:studio   # Studio at http://localhost:8082
 pnpm dev:docs     # documentation site
 ```
 
-To run the full stack yourself, see [`docker/README.md`](./docker/README.md). For more development commands, see [DEVELOPERS.md](./DEVELOPERS.md).
+To run the full stack yourself, see [`docker/README.md`](./docker/README.md). On Windows, the launchers in [`docker/windows`](./docker/windows/LEIA-ME.md) start and stop it with a double-click. For more development commands, see [DEVELOPERS.md](./DEVELOPERS.md).
 
 ## License
 

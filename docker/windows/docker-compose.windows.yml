@@ -1,0 +1,13 @@
+# Windows override, used by the launchers in this folder.
+#
+# Postgres refuses a data directory on a Windows bind mount (it cannot set the
+# file ownership and permissions it requires), so the data lives in a Docker
+# named volume instead. Compose merges service volumes by container path, so
+# this entry replaces ./volumes/db/data from docker-compose.yml.
+services:
+  db:
+    volumes:
+      - db-data:/var/lib/postgresql/data:Z
+
+volumes:
+  db-data:

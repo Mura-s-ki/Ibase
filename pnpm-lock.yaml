@@ -2246,8 +2246,8 @@ importers:
         specifier: workspace:*
         version: link:../config
       configcat-js:
-        specifier: ^9.5.1
-        version: 9.5.1
+        specifier: ^9.6.1
+        version: 9.6.1
       dat.gui:
         specifier: ^0.7.9
         version: 0.7.9
@@ -11310,12 +11310,12 @@ packages:
   confbox@0.3.2:
     resolution: {integrity: sha512-ZUAKhKlkCOrIGKc8cj7zek9s9z1mveHif/25nUshI2BzCRzF7KH7KHa+Lnh2ubq+e1tIlaFuP763mzW4qVoehg==}
 
-  configcat-common@9.3.1:
-    resolution: {integrity: sha512-yVkIbluksD/kZfVyKjLIOpwLrq3/ZRM7Lwrsz89JmbpQ6VtbnelrTQynSPElTtKjrPRZx56v3IZYk3nWTnnM6A==}
+  configcat-common@9.4.1:
+    resolution: {integrity: sha512-7fcuD3x/X+KIvnkdJfx8yK0acAz/lNUFs/EBkpMuGA+9xXslgIoDvb/qOrkNgMcMr+X6yPvXlvSKdtkgTvV1vQ==}
     deprecated: Official support for this package has ended. Please migrate to @configcat/sdk. For more information, see https://github.com/configcat/js-unified-sdk#getting-started
 
-  configcat-js@9.5.1:
-    resolution: {integrity: sha512-M7ZPMtS+wCJLsFwcMkXa/ka+r/uEbN5MYS1FEnnlM2cohvpR2vpvvSMe0fuhc83HDgXJari08LyRXay0k0S80g==}
+  configcat-js@9.6.1:
+    resolution: {integrity: sha512-zkxgZEEJeRugeNUSge8CnoIAHamcVNmIKAyJzlduXTzI6PTujZq7MdXd7+hAh+VcfxGJuxmk3n8KMWB44elHPw==}
     deprecated: Official support for this package has ended. Please migrate to @configcat/sdk. For guidance on migration, see https://configcat.com/docs/sdk-reference/js/#migration-to-the-new-sdk
 
   consola@3.4.2:
@@ -28483,13 +28483,13 @@ snapshots:
 
   confbox@0.3.2: {}
 
-  configcat-common@9.3.1:
+  configcat-common@9.4.1:
     dependencies:
       tslib: 2.8.1
 
-  configcat-js@9.5.1:
+  configcat-js@9.6.1:
     dependencies:
-      configcat-common: 9.3.1
+      configcat-common: 9.4.1
       tslib: 2.8.1
 
   consola@3.4.2: {}

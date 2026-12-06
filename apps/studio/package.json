@@ -117,7 +117,7 @@
     "lodash": "catalog:",
     "lodash-es": "catalog:",
     "lucide-react": "catalog:",
-    "markdown-table": "^3.0.3",
+    "markdown-table": "^3.1.0",
     "mime-db": "^1.53.0",
     "monaco-editor": "catalog:",
     "motion": "catalog:",

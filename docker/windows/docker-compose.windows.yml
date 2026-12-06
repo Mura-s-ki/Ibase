@@ -1,13 +1,18 @@
 # Windows override, used by the launchers in this folder.
-#
-# Postgres refuses a data directory on a Windows bind mount (it cannot set the
-# file ownership and permissions it requires), so the data lives in a Docker
-# named volume instead. Compose merges service volumes by container path, so
-# this entry replaces ./volumes/db/data from docker-compose.yml.
 services:
+  # The Ibase-branded dashboard, built from this repository by
+  # .github/workflows/ibase-studio-image.yml. iniciar.ps1 sets IBASE_STUDIO_IMAGE
+  # to the upstream image while this one is not available yet.
+  studio:
+    image: ${IBASE_STUDIO_IMAGE:-ghcr.io/mura-s-ki/ibase-studio:latest}
+
+  # Postgres refuses a data directory on a Windows bind mount (it cannot set the
+  # file ownership and permissions it requires), so the data lives in a Docker
+  # named volume instead. Compose merges service volumes by container path, so
+  # this entry replaces ./volumes/db/data from docker-compose.yml.
   db:
     volumes:
-      - db-data:/var/lib/postgresql/data:Z
+      - db-data:/var/lib/postgresql/data
 
 volumes:
   db-data:

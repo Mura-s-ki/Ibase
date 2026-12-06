@@ -1,0 +1,19 @@
+Ibase
+Copyright 2026 Gianmarco Darbello
+
+This product is a derivative work of Supabase (https://github.com/supabase/supabase),
+Copyright Supabase, Inc., licensed under the Apache License, Version 2.0.
+The full license text is in the LICENSE file.
+
+Changes made to the original work, starting from upstream commit 9140cc71 (2026-12-04):
+- Replaced the visible "Supabase" name with "Ibase" across the apps, docs, examples and
+  configuration comments, and replaced the logo, wordmark and favicons with new artwork.
+- Kept code identifiers, package names, URLs, Docker images, database role names, SDK
+  references and legal entity names unchanged.
+- Removed the marketing website (apps/www), including its blog, customer stories,
+  testimonials and legal documents, along with its end-to-end tests and CI workflows.
+- Removed the third-party testimonial quotes shown on the Studio sign-in page.
+- Removed translated READMEs other than English and Brazilian Portuguese.
+
+"Supabase" is a trademark of Supabase, Inc. Ibase is not affiliated with or endorsed by
+Supabase, Inc.

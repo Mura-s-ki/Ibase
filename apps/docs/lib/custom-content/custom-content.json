@@ -1,0 +1,13 @@
+{
+  "homepage:heading": "Ibase Documentation",
+  "metadata:application_name": "Ibase Docs",
+  "metadata:title": "Ibase Docs",
+  "navigation:logo": {
+    "light": "/docs/supabase-light.svg",
+    "dark": "/docs/supabase-dark.svg"
+  },
+  "mcp:servers": {
+    "local": "http://localhost:54321/mcp",
+    "remote": "https://mcp.supabase.com/mcp"
+  }
+}

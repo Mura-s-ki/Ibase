@@ -1,0 +1,15 @@
+[
+  {
+    "title": "From Ibase Pipelines to GTM",
+    "description": "An episode series on building a chain from an Ibase Postgres change, through Ibase Pipelines and a BigQuery warehouse, to GTM tools.",
+    "url": "https://www.skene.ai/resources/series",
+    "topics": ["Database"]
+  },
+  {
+    "title": "Moving Our AI Data Agent onto Ibase Compute",
+    "description": "How Dreambase moved its read-only AI data analyst onto Ibase Compute, next to its customers' data.",
+    "url": "https://dreambase.com/blog/running-our-data-pipeline-on-supabase-compute",
+    "topics": ["Platform"],
+    "lastEdited": "2026-10-08"
+  }
+]

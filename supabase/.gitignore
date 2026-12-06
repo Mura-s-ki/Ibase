@@ -1,0 +1,5 @@
+# Ibase
+.branches
+.temp
+snippets/*
+!snippets/seed
